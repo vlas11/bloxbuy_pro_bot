@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RobuxExpress — Сервис пополнения игрового баланса</title>
+    <style>
+        :root {
+            --bg: #0f172a;
+            --card: #1e293b;
+            --text: #f8fafc;
+            --muted: #94a3b8;
+            --accent: #3b82f6;
+            --accent-hover: #2563eb;
+            --border: #334155;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        header {
+            border-bottom: 1px solid var(--border);
+            padding: 20px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo { font-size: 1.4rem; font-weight: 700; color: var(--text); text-decoration: none; }
+        .logo span { color: var(--accent); }
+        .hero {
+            text-align: center;
+            padding: 60px 0 40px;
+        }
+        .hero h1 { font-size: 2.2rem; margin-bottom: 16px; }
+        .hero p { color: var(--muted); max-width: 600px; margin: 0 auto 30px; font-size: 1.1rem; }
+        .btn {
+            display: inline-block;
+            background: var(--accent);
+            color: #fff;
+            padding: 12px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.2s;
+        }
+        .btn:hover { background: var(--accent-hover); }
+        .section-title {
+            text-align: center;
+            font-size: 1.6rem;
+            margin: 40px 0 24px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 28px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .card h3 { font-size: 1.3rem; margin-bottom: 10px; }
+        .price { font-size: 2rem; font-weight: 700; margin: 16px 0; color: var(--accent); }
+        .card ul { list-style: none; margin-bottom: 24px; color: var(--muted); }
+        .card ul li { margin-bottom: 8px; }
+        .card ul li::before { content: "✓ "; color: var(--accent); font-weight: bold; }
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-bottom: 50px;
+        }
+        .step {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 20px;
+        }
+        .step-num {
+            display: inline-block;
+            background: var(--accent);
+            color: #fff;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            text-align: center;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .legal-box {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 40px;
+        }
+        details {
+            border-bottom: 1px solid var(--border);
+            padding: 14px 0;
+        }
+        details:last-child { border-bottom: none; }
+        summary {
+            font-weight: 600;
+            cursor: pointer;
+            color: var(--text);
+        }
+        details p {
+            margin-top: 12px;
+            color: var(--muted);
+            font-size: 0.92rem;
+        }
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 30px 0;
+            color: var(--muted);
+            font-size: 0.9rem;
+            text-align: center;
+        }
+        footer p { margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <a href="#" class="logo">Robux<span>Express</span></a>
+        <a href="https://t.me[ТВОЙ_БОТ]" class="btn" target="_blank">Открыть бота</a>
+    </header>
+
+    <section class="hero">
+        <h1>Автоматическое пополнение баланса Roblox</h1>
+        <p>Информационно-технический сервис по оперативному пополнению игрового баланса через автоматизированного Telegram-бота. Выдача кода активации сразу после оплаты.</p>
+        <a href="https://t.me[ТВОЙ_БОТ]" class="btn" target="_blank">Перейти в Telegram-бота</a>
+    </section>
+
+    <h2 class="section-title">Тарифы и услуги</h2>
+    <div class="grid">
+        <div class="card">
+            <div>
+                <h3>Пополнение на 400 Robux</h3>
+                <div class="price">550 ₽</div>
+                <ul>
+                    <li>Услуга по пополнению игрового аккаунта на 400 R$</li>
+                    <li>Мгновенная автоматическая доставка кода в Telegram</li>
+                    <li>Официальный чек самозанятого после оплаты</li>
+                    <li>Техническая поддержка при активации</li>
+                </ul>
+            </div>
+            <a href="https://t.me[ТВОЙ_БОТ]" class="btn" target="_blank">Оформить в боте</a>
+        </div>
+
+        <div class="card">
+            <div>
+                <h3>Пополнение на 800 Robux</h3>
+                <div class="price">1 050 ₽</div>
+                <ul>
+                    <li>Услуга по пополнению игрового аккаунта на 800 R$</li>
+                    <li>Мгновенная автоматическая доставка кода в Telegram</li>
+                    <li>Официальный чек самозанятого после оплаты</li>
+                    <li>Техническая поддержка при активации</li>
+                </ul>
+            </div>
+            <a href="https://t.me[ТВОЙ_БОТ]" class="btn" target="_blank">Оформить в боте</a>
+        </div>
+    </div>
+
+    <h2 class="section-title">Как происходит оказание услуги</h2>
+    <div class="steps">
+        <div class="step">
+            <div class="step-num">1</div>
+            <h4>Выбор номинала</h4>
+            <p style="color: var(--muted); font-size: 0.95rem;">Запустите бота в Telegram и выберите нужный объём пополнения.</p>
+        </div>
+        <div class="step">
+            <div class="step-num">2</div>
+            <h4>Безопасная оплата</h4>
+            <p style="color: var(--muted); font-size: 0.95rem;">Оплатите заказ банковской картой РФ или через СБП через платёжный шлюз Robokassa.</p>
+        </div>
+        <div class="step">
+            <div class="step-num">3</div>
+            <h4>Получение результата</h4>
+            <p style="color: var(--muted); font-size: 0.95rem;">Нажмите «Проверить оплату» в боте и моментально получите уникальный код активации.</p>
+        </div>
+    </div>
+
+    <h2 class="section-title">Правовая информация</h2>
+    <div class="legal-box">
+        <details>
+            <summary>Публичная оферта на оказание цифровых услуг</summary>
+            <p>
+                Настоящий документ является официальным предложением (публичной офертой) самозанятого гражданина [ТВОИ ФИО ПОЛНОСТЬЮ] (ИНН [ТВОЙ ИНН]), именуемого в дальнейшем «Исполнитель», заключить договор на оказание информационно-технических услуг по пополнению игрового баланса.<br><br>
+                1. Предмет договора: Исполнитель обязуется предоставить Заказчику уникальный цифровой код активации для пополнения игрового баланса платформы Roblox выбранного номинала в автоматическом режиме через Telegram-бота https://t.me[ТВОЙ_БОТ], а Заказчик обязуется оплатить услугу.<br>
+                2. Момент оказания услуги: Услуга считается оказанной в полном объёме и надлежащего качества с момента отображения уникального цифрового кода Заказчику в интерфейсе Telegram-бота.<br>
+                3. Порядок расчётов: Оплата производится в рублях РФ через платёжный сервис Robokassa (банковские карты МИР, Visa, MasterCard, СБП).
+            </p>
+        </details>
+
+        <details>
+            <summary>Условия возврата и обмена</summary>
+            <p>
+                В соответствии с законодательством РФ (ст. 26.1 Закона «О защите прав потребителей»), цифровой контент и уникальные коды активации надлежащего качества, имеющие индивидуально-определённые свойства, не подлежат возврату или обмену после их предоставления Заказчику.<br><br>
+                В случае технической неисправности предоставленного кода (при условии, что код не был активирован ранее и предоставлена видеозапись экрана с момента получения кода до попытки его активации) Исполнитель производит замену кода или полный возврат денежных средств на карту плательщика в течение 3 рабочих дней. Обращения принимаются через поддержку: @[ТВОЙ_ТЕЛЕГРАМ_ПОДДЕРЖКИ] или по email: [ТВОЙ_EMAIL].
+            </p>
+        </details>
+
+        <details>
+            <summary>Политика конфиденциальности</summary>
+            <p>
+                Исполнитель уважает право пользователей на конфиденциальность. При оформлении заказа через Telegram-бота обрабатываются исключительно технические идентификаторы пользователя Telegram (User ID) и данные о статусе платежа, необходимые для исполнения заказа и формирования чека в системе «Мой налог». Платёжные данные банковских карт обрабатываются исключительно на стороне сертифицированного платёжного шлюза Robokassa и не передаются Исполнителю.
+            </p>
+        </details>
+    </div>
+
+    <footer>
+        <p><strong>Исполнитель:</strong> Самозанятый [ТВОИ ФИО ПОЛНОСТЬЮ] | ИНН: [ТВОЙ ИНН]</p>
+        <p><strong>Поддержка:</strong> Telegram: <a href="https://t.me[ТВОЙ_ТЕЛЕГРАМ_ПОДДЕРЖКИ]" style="color: var(--accent);">@[ТВОЙ_ТЕЛЕГРАМ_ПОДДЕРЖКИ]</a> | Email: [ТВОЙ_EMAIL]</p>
+        <p>Приём платежей осуществляется через сервис Robokassa (Банковские карты РФ, СБП)</p>
+        <p style="margin-top: 10px; font-size: 0.8rem;">Сервис не аффилирован с Roblox Corporation. Все торговые марки принадлежат их правообладателям.</p>
+    </footer>
+</div>
+
+</body>
+</html>
