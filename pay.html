@@ -210,7 +210,7 @@
 
     <script>
         // Подставляем данные из URL, если бот передал параметры
-        // Пример ссылки из бота: https://vlas11.github.io/pay.html?item=100+Robux&amount=185&order=12345
+        // Пример ссылки из бота: https://vlas11.github.io/bloxbuy_pro_bot/pay.html?item=100+Robux&amount=185&order=12345
         const params = new URLSearchParams(window.location.search);
         if (params.get('order')) document.getElementById('order-id').textContent = '#' + params.get('order');
         if (params.get('item')) document.getElementById('item-name').textContent = params.get('item');
