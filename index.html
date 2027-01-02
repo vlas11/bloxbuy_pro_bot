@@ -142,6 +142,24 @@
         .btn-lang:hover {
             border-color: var(--accent);
         }
+        .tg-hint {
+          margin-top: 12px;
+          font-size: 13px;
+          color: #94a3b8;
+        }
+        
+        .copy-nick {
+          color: var(--accent, #3b82f6);
+          font-weight: 600;
+          cursor: pointer;
+          border-bottom: 1px dashed currentColor;
+          padding-bottom: 1px;
+          transition: opacity 0.2s;
+        }
+        
+        .copy-nick:hover {
+          opacity: 0.8;
+        }
     </style>
 </head>
 <body>
@@ -151,14 +169,15 @@
         <a href="#" class="logo">Blox<span>Buy</span></a>
         <div style="display: flex; gap: 10px; align-items: center;">
             <button id="lang-btn" class="btn-lang">EN</button>
-            <a href="https://t.me/bloxbuy_pro_bot" class="btn" target="_blank" data-i18n="open_bot">Открыть бота</a>
+            <a href="https://t.me/bloxbuy_pro_bot" onclick="openTg(event, 'bloxbuy_pro_bot')" class="btn" target="_blank" data-i18n="open_bot">Открыть бота</a>
         </div>
     </header>
 
     <section class="hero">
         <h1 data-i18n="hero_title">Коды активации для пополнения игрового баланса Roblox</h1>
         <p data-i18n="hero_desc">Магазин кодов для пополнения игрового баланса. Выдача через автоматизированного Telegram-бота сразу после оплаты.</p>
-        <a href="https://t.me/bloxbuy_pro_bot" class="btn" target="_blank" data-i18n="hero_btn">Перейти в Telegram-бота</a>
+        <a href="https://t.me/bloxbuy_pro_bot" onclick="openTg(event, 'bloxbuy_pro_bot')" class="btn" target="_blank" data-i18n="hero_btn">Перейти в Telegram-бота</a>
+        <p class="tg-hint" data-i18n-html="tg_hint">Если бот не открылся автоматически при нажатии, напишите в поиске Telegram: <span class="copy-nick" onclick="copyNick('@bloxbuy_pro_bot', this)">@bloxbuy_pro_bot</span> (нажмите, чтобы скопировать)</p>
     </section>
 
     <h2 class="section-title" data-i18n="products_title">Товары</h2>
@@ -174,7 +193,7 @@
                     <li data-i18n="prod_support">Техническая поддержка при активации</li>
                 </ul>
             </div>
-            <a href="https://t.me/bloxbuy_pro_bot" class="btn" target="_blank" data-i18n="prod_btn">Оформить в боте</a>
+            <a href="https://t.me/bloxbuy_pro_bot" onclick="openTg(event, 'bloxbuy_pro_bot')" class="btn" target="_blank" data-i18n="prod_btn">Оформить в боте</a>
         </div>
         <div class="card">
             <div>
@@ -187,7 +206,7 @@
                     <li data-i18n="prod_support">Техническая поддержка при активации</li>
                 </ul>
             </div>
-            <a href="https://t.me/bloxbuy_pro_bot" class="btn" target="_blank" data-i18n="prod_btn">Оформить в боте</a>
+            <a href="https://t.me/bloxbuy_pro_bot" onclick="openTg(event, 'bloxbuy_pro_bot')" class="btn" target="_blank" data-i18n="prod_btn">Оформить в боте</a>
         </div>
         <div class="card">
             <div>
@@ -200,7 +219,7 @@
                     <li data-i18n="prod_support">Техническая поддержка при активации</li>
                 </ul>
             </div>
-            <a href="https://t.me/bloxbuy_pro_bot" class="btn" target="_blank" data-i18n="prod_btn">Оформить в боте</a>
+            <a href="https://t.me/bloxbuy_pro_bot" onclick="openTg(event, 'bloxbuy_pro_bot')" class="btn" target="_blank" data-i18n="prod_btn">Оформить в боте</a>
         </div>
         <div class="card">
             <div>
@@ -213,7 +232,7 @@
                     <li data-i18n="prod_support">Техническая поддержка при активации</li>
                 </ul>
             </div>
-            <a href="https://t.me/bloxbuy_pro_bot" class="btn" target="_blank" data-i18n="prod_btn">Оформить в боте</a>
+            <a href="https://t.me/bloxbuy_pro_bot" onclick="openTg(event, 'bloxbuy_pro_bot')" class="btn" target="_blank" data-i18n="prod_btn">Оформить в боте</a>
         </div>
     </div>
 
@@ -222,7 +241,7 @@
         <div class="step">
             <div class="step-num">1</div>
             <h4 data-i18n="step1_title">Выбор номинала</h4>
-            <p style="color: var(--muted); font-size: 0.95rem;" data-i18n="step1_desc">Запустите бота в Telegram и выберите нужный объём пополнения в меню (с помощью кнопок).</p>
+            <p style="color: var(--muted); font-size: 0.95rem;" data-i18n="step1_desc">Запустите бота @bloxbuy_pro_bot в Telegram и выберите нужный объём пополнения в меню (с помощью кнопок).</p>
         </div>
         <div class="step">
             <div class="step-num">2</div>
@@ -250,14 +269,14 @@
 
         <details>
             <summary data-i18n="refund_title">Условия возврата и обмена</summary>
-            <p data-i18n="refund_p1">5.1       В соответствии с законодательством РФ (ст. 26.1 Закона «О защите прав потребителей»), цифровой контент и уникальные коды активации надлежащего качества, имеющие индивидуально-определённые свойства, не подлежат возврату или обмену после их предоставления Заказчику.</p>
+            <p data-i18n="refund_p1">5.1      В соответствии с законодательством РФ (ст. 26.1 Закона «О защите прав потребителей»), цифровой контент и уникальные коды активации надлежащего качества, имеющие индивидуально-определённые свойства, не подлежат возврату или обмену после их предоставления Заказчику.</p>
             <p data-i18n="refund_p2">5.2      Требование Покупателя об обмене либо о возврате Товара подлежит удовлетворению, если Товар не был в употреблении, сохранены его потребительские свойства и имеются доказательства приобретения его у Продавца, а также доказательства его неисправности.</p>
             <p data-i18n="refund_p3">5.3      Доказательством неисправности кода активации служит скриншот неуспешной активации кода (при этом код не должен быть успешно активирован покупателем ранее), а также прилагающийся скриншот(-ы) баланса покупателя в игре «Roblox» в валютах, доступных покупателю внутри игры. Продавец вправе запросить видеозапись экрана с момента получения кода до попытки его активации, и отказать в возврате при её непредоставлении.</p>
             <p data-i18n-html="refund_more"><strong><a href="oferta.pdf" target="_blank">Подробнее в оферте</a></strong></p>
 
-            <p style="color: red;" data-i18n="refund_warn">ЕСЛИ ВЫ УВЕРЕНЫ ЧТО КОД НЕРАБОЧИЙ, ОБРАТИТЕСЬ В ПОДДЕРЖКУ!</p>
+            <p style="color: red;" data-i18n="refund_warn">Если вы уверены что код нерабочий, обратитесь в поддержку!</p>
             
-            <p data-i18n-html="contacts_line">Контакты поддержки: Telegram: <a href="https://t.me/bbuy_support_bot" style="color: var(--accent);">@bbuy_support_bot</a> | Email: bloxbuy@inbox.ru</p>
+            <p data-i18n-html="contacts_line">Контакты поддержки: Telegram: <a href="https://t.me/bbuy_support_bot" onclick="openTg(event, 'bbuy_support_bot')" style="color: var(--accent);">@bbuy_support_bot</a> | Email: bloxbuy@inbox.ru</p>
         </details>
 
         <details>
@@ -268,7 +287,7 @@
 
     <footer>
         <p data-i18n-html="footer_ip"><strong>Исполнитель:</strong> ИП Гутов Власий Михайлович | ИНН: 525821428641 | ОРГНИП: 326527500195122</p>
-        <p data-i18n-html="footer_support"><strong>Поддержка:</strong> Telegram: <a href="https://t.me/bbuy_support_bot" style="color: var(--accent);">@bbuy_support_bot</a> | Email: bloxbuy@inbox.ru</p>
+        <p data-i18n-html="footer_support"><strong>Поддержка:</strong> Telegram: <a href="https://t.me/bbuy_support_bot" onclick="openTg(event, 'bbuy_support_bot')" style="color: var(--accent);">@bbuy_support_bot</a> | Email: bloxbuy@inbox.ru</p>
         <p data-i18n="footer_pay">Приём платежей осуществляется через Банковские карты РФ и по СБП</p>
         <p style="margin-top: 10px; font-size: 0.8rem;" data-i18n="footer_disclaimer">Сервис не аффилирован с Roblox Corporation. Все торговые марки принадлежат их правообладателям.</p>
     </footer>
@@ -282,6 +301,7 @@ const translations = {
         hero_title: "Коды активации для пополнения игрового баланса Roblox",
         hero_desc: "Магазин кодов для пополнения игрового баланса. Выдача через автоматизированного Telegram-бота сразу после оплаты.",
         hero_btn: "Перейти в Telegram-бота",
+        tg-hint: "Если бот не открылся автоматически при нажатии, напишите в поиске Telegram: <span class="copy-nick" onclick="copyNick('@bloxbuy_pro_bot', this)">@bloxbuy_pro_bot</span> (нажмите, чтобы скопировать)</p>,
         products_title: "Товары",
         prod_unique_100: "Покупка уникального кода на 100 R$",
         prod_unique_200: "Покупка уникального кода на 199-200 R$",
@@ -322,6 +342,7 @@ const translations = {
         hero_title: "Activation codes to top up your Roblox game balance",
         hero_desc: "Digital store for Roblox balance top-up codes. Instant delivery via an automated Telegram bot right after payment.",
         hero_btn: "Go to Telegram Bot",
+        tg-hint: "If bot doesn't open when you press the button, add it in Telegram manually: <span class="copy-nick" onclick="copyNick('@bloxbuy_pro_bot', this)">@bloxbuy_pro_bot</span> (click to copy)</p>,
         products_title: "Products",
         prod_unique_100: "Unique activation code for 100 R$",
         prod_unique_200: "Unique activation code for 199-200 R$",
@@ -395,6 +416,27 @@ langBtn.addEventListener('click', () => {
 if (currentLang !== 'ru') {
     setLanguage(currentLang);
 }
+
+// Универсальное открытие любого бота (и основного, и поддержки)
+function openTg(e, username) {
+e.preventDefault();
+window.location.href = "tg://resolve?domain=" + username;
+setTimeout(function() {
+    window.location.href = "https://t.me/" + username;
+    }, 1200);
+}
+
+// Копирование ника по клику с учётом текущего языка
+function copyNick(text, el) {
+navigator.clipboard.writeText(text).then(function() {
+    const isEn = localStorage.getItem('lang') === 'en';
+    el.textContent = isEn ? 'Copied!' : 'Скопировано!';
+    setTimeout(function() {
+        el.textContent = text;
+        }, 1500);
+    });
+}
+
 </script>
     
 </body>
